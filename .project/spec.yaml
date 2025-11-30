@@ -110,7 +110,7 @@ environment:
     compose_file_path: ""
 execution:
     apps:
-        - name: Visual Studio Code
+        - name: VS Code
           type: vs-code
           class: native
           start_command: ""
